@@ -9,6 +9,7 @@ export function Header() {
     { href: "/", label: "Events" },
     { href: "/dashboard", label: "My Dashboard" },
     { href: "/organizer", label: "Organizer Hub" },
+    { href: "/chat", label: "Community Chat" },
   ];
 
   return (

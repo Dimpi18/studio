@@ -1,3 +1,5 @@
+import type { Timestamp } from 'firebase/firestore';
+
 export interface Event {
   eventId: string;
   title: string;
@@ -18,4 +20,15 @@ export interface User {
   year: string;
   interests: string[];
   registeredEvents: string[]; // Array of eventIds
+}
+
+export interface ChatMessage {
+  id?: string;
+  text: string;
+  user: {
+    id: string;
+    name: string;
+    avatar: string;
+  };
+  timestamp: Timestamp | Date;
 }
